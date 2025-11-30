@@ -10,10 +10,12 @@ import SwiftUI
 @main
 struct Assignment3YashikaApp: App {
     let persistenceController = PersistenceController.shared
+    
+    @StateObject var fetch = GetData()
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView(fetch:fetch)
                 .environment(\.managedObjectContext, persistenceController.container.viewContext)
         }
     }

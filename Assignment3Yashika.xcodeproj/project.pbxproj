@@ -6,13 +6,35 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		CE2E79652ED13E3600412908 /* MapKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE2E79642ED13E3600412908 /* MapKit.framework */; };
+		CE2E79672ED13E3E00412908 /* CoreLocation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE2E79662ED13E3E00412908 /* CoreLocation.framework */; };
+		CE2E79692ED13E4300412908 /* CoreLocationUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE2E79682ED13E4300412908 /* CoreLocationUI.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		CE2E794D2ED13E2100412908 /* Assignment3Yashika.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Assignment3Yashika.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CE2E79642ED13E3600412908 /* MapKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MapKit.framework; path = System/Library/Frameworks/MapKit.framework; sourceTree = SDKROOT; };
+		CE2E79662ED13E3E00412908 /* CoreLocation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocation.framework; path = System/Library/Frameworks/CoreLocation.framework; sourceTree = SDKROOT; };
+		CE2E79682ED13E4300412908 /* CoreLocationUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocationUI.framework; path = System/Library/Frameworks/CoreLocationUI.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		CE2E79812EDBA81000412908 /* Exceptions for "Assignment3Yashika" folder in "Assignment3Yashika" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = CE2E794C2ED13E2100412908 /* Assignment3Yashika */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		CE2E794F2ED13E2100412908 /* Assignment3Yashika */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				CE2E79812EDBA81000412908 /* Exceptions for "Assignment3Yashika" folder in "Assignment3Yashika" target */,
+			);
 			path = Assignment3Yashika;
 			sourceTree = "<group>";
 		};
@@ -23,6 +45,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CE2E79672ED13E3E00412908 /* CoreLocation.framework in Frameworks */,
+				CE2E79692ED13E4300412908 /* CoreLocationUI.framework in Frameworks */,
+				CE2E79652ED13E3600412908 /* MapKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,6 +58,7 @@
 			isa = PBXGroup;
 			children = (
 				CE2E794F2ED13E2100412908 /* Assignment3Yashika */,
+				CE2E79632ED13E3600412908 /* Frameworks */,
 				CE2E794E2ED13E2100412908 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +69,16 @@
 				CE2E794D2ED13E2100412908 /* Assignment3Yashika.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		CE2E79632ED13E3600412908 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				CE2E79682ED13E4300412908 /* CoreLocationUI.framework */,
+				CE2E79662ED13E3E00412908 /* CoreLocation.framework */,
+				CE2E79642ED13E3600412908 /* MapKit.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -254,6 +290,11 @@
 				DEVELOPMENT_ASSET_PATHS = "\"Assignment3Yashika/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Assignment3Yashika/Info.plist;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "The app needs to access your location.";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "The app needs to access your location.";
+				INFOPLIST_KEY_NSLocationUsageDescription = "The app needs your location";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "The app needs your location.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -282,6 +323,11 @@
 				DEVELOPMENT_ASSET_PATHS = "\"Assignment3Yashika/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Assignment3Yashika/Info.plist;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "The app needs to access your location.";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "The app needs to access your location.";
+				INFOPLIST_KEY_NSLocationUsageDescription = "The app needs your location";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "The app needs your location.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
